@@ -1,0 +1,12 @@
+## Splash Page
+![image](https://github.com/moogchoi/MoogCloud/assets/129936798/cc55d34b-609c-48a2-9746-fa9688f7601a)
+
+## Song (Feature 1)
+![image](https://github.com/moogchoi/MoogCloud/assets/129936798/4399914f-8746-4585-ac11-4012ec66776d)
+
+## Upload/edit song (Feature 1)
+![image](https://github.com/moogchoi/MoogCloud/assets/129936798/12a512d4-b80b-4945-becc-706b48bbb2b8)
+
+## Add/edit comments (Feature 2)
+![image](https://github.com/moogchoi/MoogCloud/assets/129936798/287ab939-c543-47bd-a7b9-659b69854168)
+![image](https://github.com/moogchoi/MoogCloud/assets/129936798/4b990b66-e663-4e9c-974d-98319aeaeb40)
