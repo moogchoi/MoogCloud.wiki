@@ -8,6 +8,8 @@
 
 ## Upload/edit song (Feature 1)
 ![image](https://github.com/moogchoi/MoogCloud/assets/129936798/12a512d4-b80b-4945-becc-706b48bbb2b8)
+![image](https://github.com/moogchoi/MoogCloud/assets/129936798/bf535095-6cd6-4127-a077-d1e47e01d0ad)
+
 
 ## Add/edit comments (Feature 2)
 ![image](https://github.com/moogchoi/MoogCloud/assets/129936798/287ab939-c543-47bd-a7b9-659b69854168)
