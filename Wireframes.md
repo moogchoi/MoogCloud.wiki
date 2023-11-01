@@ -1,5 +1,7 @@
 ## Splash Page
 ![image](https://github.com/moogchoi/MoogCloud/assets/129936798/cc55d34b-609c-48a2-9746-fa9688f7601a)
+![image](https://github.com/moogchoi/MoogCloud/assets/129936798/1d7e2363-3109-454f-b347-11e09510ec35)
+
 
 ## Song (Feature 1)
 ![image](https://github.com/moogchoi/MoogCloud/assets/129936798/4399914f-8746-4585-ac11-4012ec66776d)
