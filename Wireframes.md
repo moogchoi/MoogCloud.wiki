@@ -14,3 +14,5 @@
 ## Add/edit comments (Feature 2)
 ![image](https://github.com/moogchoi/MoogCloud/assets/129936798/287ab939-c543-47bd-a7b9-659b69854168)
 ![image](https://github.com/moogchoi/MoogCloud/assets/129936798/4b990b66-e663-4e9c-974d-98319aeaeb40)
+![image](https://github.com/moogchoi/MoogCloud/assets/129936798/8d2a3a7c-9f60-4639-a0ad-4f5b953eab7d)
+
